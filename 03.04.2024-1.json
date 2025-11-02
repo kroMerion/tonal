@@ -1,0 +1,25 @@
+{
+    "name": "Jon Evans",
+    "age": 3,
+    "address": {
+        "street": "Jonathan Drive",
+        "city": "Lammouth",
+        "state": "New Hampshire",
+        "zip": "43530"
+    },
+    "contact": {
+        "phone": "235.687.9552x193",
+        "servicePhone": "800404712"
+    },
+    "birthday": "2022-06-09",
+    "ip": "201.234.114.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine table ground should chance explain series. Hair window top.\nPiece rate right piece. Including source to sound. Rule condition treatment water too sound major.",
+        "bio": "Good TV husband. Continue six so. Worker people professor begin Republican."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
