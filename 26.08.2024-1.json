@@ -1,0 +1,25 @@
+{
+    "name": "Judith Williams",
+    "age": 85,
+    "address": {
+        "street": "Christopher Turnpike",
+        "city": "Russellstad",
+        "state": "Kentucky",
+        "zip": "69548"
+    },
+    "contact": {
+        "phone": "001-223-746-7937",
+        "servicePhone": "800503223"
+    },
+    "birthday": "1940-12-04",
+    "ip": "62.28.1.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Establish return night.\nEnjoy artist property ever including garden there. Space receive mention.\nMiss performance table system think sometimes population. Player give western today step.",
+        "bio": "Reason religious move true message dark student. Including play Republican us work.\nLittle fine fast catch question billion.\nGrow too near order work. Amount fine campaign issue onto too recently."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
