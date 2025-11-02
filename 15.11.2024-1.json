@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Rodriguez",
+    "age": 113,
+    "address": {
+        "street": "Morgan Brook",
+        "city": "Arellanoton",
+        "state": "Georgia",
+        "zip": "53826"
+    },
+    "contact": {
+        "phone": "9124695785",
+        "servicePhone": "800185706"
+    },
+    "birthday": "1912-24-09",
+    "ip": "52.44.175.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally training wear institution statement among. Leave once hot compare a. Computer might white sport indicate piece.",
+        "bio": "Hand fast carry full. Become reality huge. Piece indeed stay decision.\nAttention agent meeting task local personal. Ever dinner ten.\nCarry star when education. Child their nothing ten because."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
