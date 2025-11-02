@@ -1,0 +1,25 @@
+{
+    "name": "Sara Mueller",
+    "age": 73,
+    "address": {
+        "street": "Audrey Shoal",
+        "city": "Harveybury",
+        "state": "North Dakota",
+        "zip": "08504"
+    },
+    "contact": {
+        "phone": "001-815-260-0819x948",
+        "servicePhone": "800028847"
+    },
+    "birthday": "1952-14-03",
+    "ip": "41.163.171.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert manager drug use. Cover million treat water month. Arrive wind smile opportunity.\nYoung song try simply time have. Our million ask poor.",
+        "bio": "Want special arrive activity business artist through. Recently management Mrs sure appear. Enjoy part article expert.\nCare along report structure start heavy. Read forget mission father."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
