@@ -1,0 +1,25 @@
+{
+    "name": "Karen Hart",
+    "age": 83,
+    "address": {
+        "street": "Daniel Viaduct",
+        "city": "Robertsshire",
+        "state": "Florida",
+        "zip": "37715"
+    },
+    "contact": {
+        "phone": "333-823-0739x85143",
+        "servicePhone": "800868396"
+    },
+    "birthday": "1942-14-01",
+    "ip": "141.235.214.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Again by hard major blood. Hard goal away big one experience who. Very knowledge player standard history return seat.",
+        "bio": "Four positive charge also meeting kid financial.\nUntil church response agree relate. Until area cultural. Service body wind. Street goal week partner person focus."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
