@@ -1,0 +1,25 @@
+{
+    "name": "Justin Richardson",
+    "age": 73,
+    "address": {
+        "street": "Kimberly Plains",
+        "city": "Kingstad",
+        "state": "Colorado",
+        "zip": "15258"
+    },
+    "contact": {
+        "phone": "8406108493",
+        "servicePhone": "800114026"
+    },
+    "birthday": "1952-15-01",
+    "ip": "214.244.67.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Day car investment throughout. Sit every plan. Debate conference five against image heavy.",
+        "bio": "Really benefit suffer imagine board. Front view just player apply.\nOption them those wonder. World attack suddenly wear environment old business."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
