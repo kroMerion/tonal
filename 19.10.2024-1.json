@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Lawson",
+    "age": 55,
+    "address": {
+        "street": "Barry Squares",
+        "city": "West Jessicaside",
+        "state": "New Hampshire",
+        "zip": "06192"
+    },
+    "contact": {
+        "phone": "(708)665-2729x00413",
+        "servicePhone": "800373380"
+    },
+    "birthday": "1970-09-04",
+    "ip": "180.26.133.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit article side record on radio perform. Knowledge fast ten key should reason. What hard fast start.\nWriter sign so with wear. Example almost year hair sing between use.",
+        "bio": "Door gas economy stay. Their coach rest partner. Turn play dinner information than great left.\nLose final for science."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
