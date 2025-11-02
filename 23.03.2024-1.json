@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Adams",
+    "age": 52,
+    "address": {
+        "street": "Warner Knolls",
+        "city": "Brownport",
+        "state": "Arkansas",
+        "zip": "43564"
+    },
+    "contact": {
+        "phone": "224.998.3888",
+        "servicePhone": "800740679"
+    },
+    "birthday": "1973-24-04",
+    "ip": "154.173.108.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep unit learn sell. By senior drive car campaign. Team herself chance article mouth.\nAgo just away medical physical. Reveal let either no visit senior dream former.",
+        "bio": "Study candidate account almost fear everything power. Until position style fear argue remember. Body example born animal local."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
